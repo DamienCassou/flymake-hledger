@@ -1,8 +1,9 @@
 ;;; flymake-hledger-test.el --- Tests for flymake-hledger  -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2023  Damien Cassou
+;; Copyright (C) 2023-2026  Damien Cassou and Simon Michael
 
 ;; Author: Damien Cassou <damien@cassou.me>
+;;         Simon Michael <simon@joyful.com>
 ;; Keywords:
 
 ;; This program is free software; you can redistribute it and/or modify
