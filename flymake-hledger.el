@@ -6,7 +6,7 @@
 ;;         Simon Michael <simon@joyful.com>
 ;; URL: https://github.com/DamienCassou/flymake-hledger
 ;; Package-Requires: ((emacs "28.2"))
-;; Version: 0.1.0
+;; Version: 1.0.0
 
 ;; This program is free software; you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by
