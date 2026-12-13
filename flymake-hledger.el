@@ -1,6 +1,6 @@
 ;;; flymake-hledger.el --- Flymake module to check hledger journals  -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2023  Damien Cassou
+;; Copyright (C) 2023-2026  Damien Cassou
 
 ;; Author: Damien Cassou <damien@cassou.me>
 ;; URL: https://github.com/DamienCassou/flymake-hledger

@@ -69,6 +69,6 @@ commands to keys by default; you might like to bind them, eg:
 
 ** License
 
-See [[file:COPYING][COPYING]]. Copyright (c) 2023 [[mailto:damien@cassou.me][Damien Cassou]].
+See [[file:COPYING][COPYING]]. Copyright (c) 2023-2026 [[mailto:damien@cassou.me][Damien Cassou]].
 
 #  LocalWords:  backend
